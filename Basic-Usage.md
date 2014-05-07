@@ -50,3 +50,8 @@ http://your-ip:8890/
 if you log into this with your web browser and the dba credentials that you see when you log in as the `ubuntu` user,  you get access to a rich administrative interface.  If you want to do SPARQL queries,  click on the `Database` tab,  then on the `Interactive SQL` tab and prefix your queries with the keyword `sparql`.
 
 ![Screenshot](https://raw.githubusercontent.com/paulhoule/images/master/VirtuosoQuery.PNG)
+
+## sparql protocol endpoint
+
+## port 1111 protocol
+
