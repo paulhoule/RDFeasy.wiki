@@ -12,4 +12,10 @@ RDFEasy BaseKB Gold Compact consists of
 4. A database (:BaseKB) containing information from Freebase
 5. facts from :SubjectiveEye that assign subjective importance to topics in :BaseKB
 
+RDFEasy is the name of the packaging technology.
+
 [:BaseKB](http://basekb.com/) is a cleaned and purified extract of Freebase.
+
+[:BaseKB Gold](http://basekb.com/gold/) is :BaseKB captured at a specific moment in time.
+
+"Compact" indicates that choices were made to remove repetitive or bulky facts (such as full-text descriptions)
