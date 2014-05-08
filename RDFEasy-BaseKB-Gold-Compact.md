@@ -18,4 +18,4 @@ RDFEasy is the name of the packaging technology.
 
 [:BaseKB Gold](http://basekb.com/gold/) is :BaseKB captured at a specific moment in time.
 
-This product is "compact" because it is a subset of facts from Freebase that eliminates repetitive and bulky facts.  This simplifies the product,  improves performance and reduces operating cost.
+The [Compact]([/wiki/Compact]) edition is a subset of facts from Freebase designed to maximize performance.
