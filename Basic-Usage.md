@@ -51,7 +51,49 @@ if you log into this with your web browser and the dba credentials that you see 
 
 ![Screenshot](https://raw.githubusercontent.com/paulhoule/images/master/VirtuosoQuery.PNG)
 
-## sparql protocol endpoint
+## SPARQL protocol endpoint
 
-## port 1111 protocol
+A SPARQL protocol endpoint is available at
 
+```
+http://your-ip:8890/sparql-auth
+```
+
+this endpoint supports HTTP digest authentication.  The following code snippet is used to
+make a query in Java with the Jena framework.
+
+```
+  String service="http://54.196.0.151:8890/sparql-auth";
+  Query q= QueryFactory.create("select (count(*) as ?cnt) { ?s ?p ?o . }");
+  HttpAuthenticator a =new SimpleAuthenticator("dba","EvyWhb1UWaLK5wfD".toCharArray());
+  QueryExecution x= QueryExecutionFactory.sparqlService(service, q, a);
+  ResultSet s=x.execSelect();
+
+  int count=s.next().get("cnt").asLiteral().getInt();
+  System.out.println("Count = "+count);
+```
+
+Note that the SPARQL query we're running is slightly different from what I ran previously because (1) Jena parses queries sent through this interface and (2) Virtuoso is more lenient than a standard SPARQL implementation.  The following query works on all SPARQL implementations
+
+```
+  select (count(*) as ?cnt) { ?s ?p ? o . }
+```
+
+The specific difference here is that the standard requires the parenthesis enclosing the expression and name in the select clause but Virtuoso lets you get away without it.
+
+By default,  OpenLink Virtuoso publishes a public SPARQL endpoint at
+
+```
+http://your-ip:8890/sparql
+```
+
+but this is disabled by RDFEasy in the packaging process.  If you wish,  you can enable the SPARQL endpoint by typing the shell command
+
+```
+enable_public_sparql
+```
+
+
+## ODBC access
+
+You can make SQL connections to Virtuoso on port 1111 through ODBC or JDBC.  See the [driver documentation](http://docs.openlinksw.com/virtuoso/accessinterfaces.html) for more details.
