@@ -1,6 +1,6 @@
 # Introduction
 
-This document describes the contents of "RDFEasy BaseKB Gold Compact" with pointers to usage information.
+This document describes the contents of "RDFEasy BaseKB Gold Compact Edition" with pointers to usage information.
 
 # What's in the Box?
 
