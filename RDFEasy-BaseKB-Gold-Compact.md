@@ -27,3 +27,13 @@ This product is packaged as ami-18ca2970.  (TBC:  How exactly to get it on the m
 # Getting Started
 
 Once the system is initialized (this may take 10-20 minutes after boot) you can run SPARQL queries against the data with the included OpenLink Virtuoso 7 Open Source Edition database.  [See here](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage) for more details.
+
+# Legal
+
+This AMI is based an the Ubuntu 13.10 AMI supplied by Amazon Web Services;  components of Ubuntu are under the GNU Public License and other open source software licenses.  Virtuoso Open Source Edition is 
+Copyright (C) 1998-2014 OpenLink Software licensed under the GNU Public License.  RDFEasy is Copyright (C) 2014 Ontology2 licensed under the MIT License.
+
+:BaseKB data is Copyright (C) 2014 Ontology2 and is available under a CC-BY/US License. :BaseKB contains data from [http://freebase.com/](Freebase.)
+
+:SubjectiveEye data is Copyright (C) 2014 Ontology2 data is available under CC-BY-SA/US.  :SubjectiveEye contains data from [Wikimedia Foundation usage logs](http://dumps.wikimedia.org/other/pagecounts-raw/).
+
