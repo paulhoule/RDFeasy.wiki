@@ -12,7 +12,11 @@ Several technological advances make this possible:
 
 # Documentation
 
-* Guides
-* * Basic Usage
+_Guides_
+* Basic Usage
+* Maintenance
+* Security
+* Loading Data into RDFEasy
+
 
 
