@@ -6,4 +6,4 @@ I boot up RDFeasy and go through the checklist.  After disabling fulltext I make
 NumberOfBuffers          = 5440000
 MaxDirtyBuffers          = 4000000
 ```
-since now I have double RAM the RAM.
+since now I have double RAM.  Also on the tail end of large runs I've seen that the default `MaxCheckpointRemap` is being overrun,  which does seem to slow down checkpointing.
