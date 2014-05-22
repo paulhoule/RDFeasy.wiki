@@ -8,7 +8,7 @@ RDFEasy is intended for use with R3-series machines,  which are attached to high
 
 # Checklist
 
-1. Launch AMI;  keep track of the security certificate that you'll need to log into it
+1. [Launch AMI](https://aws.amazon.com/marketplace/pp/B00KDO5IFA);  keep track of the security certificate that you'll need to log into it
 2. Wait.  It could take from 10 or 20 minutes for the system to initialize for the first time.  If you log into the system before it is ready,  you won't see the database login credentials before the prompt.
 3. Log into the AWS instance as the "ubuntu" user using your security key.
 4. If the system is ready to use,  the database login credentials are displayed at the command line.  You are free to change these manually,  but this will break automated scripts in the RDFEasy package if you choose to use them.
