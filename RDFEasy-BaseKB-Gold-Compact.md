@@ -2,7 +2,7 @@
 
 RDFEasy BaseKB Gold Compact consists of
 
-1. Ubuntu Linux
+1. Ubuntu Linux 13.10
 2. OpenLink Virtuoso Open Source Edition
 3. A collection of shell scripts for automation
 4. A database (:BaseKB) containing information from Freebase
