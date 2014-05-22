@@ -1,7 +1,3 @@
-# Introduction
-
-This document describes the contents of "RDFEasy BaseKB Gold Compact Edition" with pointers to usage information.
-
 # What's in the Box?
 
 RDFEasy BaseKB Gold Compact consists of
@@ -22,7 +18,7 @@ The [Compact]([/wiki/Compact]) edition is a subset of facts from Freebase that m
 
 # How to get it
 
-This product is packaged as ami-18ca2970.  (TBC:  How exactly to get it on the marketplace,  pricing,  and instance selection should be mentioned.)
+This product is on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KDO5IFA) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
 
 # Getting Started
 
