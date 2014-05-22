@@ -28,8 +28,7 @@ Connected to OpenLink Virtuoso
 Driver: 07.10.3208 OpenLink Virtuoso ODBC Driver
 OpenLink Interactive SQL (Virtuoso), version 0.9849b.
 Type HELP; for help and EXIT; to exit.
-SQL> sparql select count(*) as ?cnt { ?s ?p ?o . }
-Type the rest of statement, end with a semicolon (;)> ;
+SQL> sparql select count(*) as ?cnt { ?s ?p ?o . } ;
 cnt
 INTEGER
 _______________________________________________________________________________
