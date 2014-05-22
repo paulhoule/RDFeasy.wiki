@@ -12,11 +12,11 @@ Several technological advances make this possible:
 
 # Documentation
 
-_Guides_
-* Basic Usage
-* Maintenance
-* Security
-* Loading Data into RDFEasy
+## Topics
 
+* [Basic Usage](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage)
 
+## Products
+
+* [RDFEasy BaseKB Gold Compact](https://github.com/paulhoule/RDFeasy/wiki/RDFEasy-BaseKB-Gold-Compact) (see [Compact Edition](https://github.com/paulhoule/RDFeasy/wiki/Compact-Edition))
 
