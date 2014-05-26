@@ -15,6 +15,7 @@ Several technological advances make this possible:
 ## Topics
 
 * [Basic Usage](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage)
+* [Loading Data Checklist](https://github.com/paulhoule/RDFeasy/wiki/Loading-Data-Checklist)
 
 ## Products
 
