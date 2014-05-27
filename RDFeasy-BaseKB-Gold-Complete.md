@@ -14,7 +14,7 @@ RDFeasy BaseKB Gold Complete consists of
 
 [:BaseKB Gold](http://basekb.com/gold/) is :BaseKB captured at a specific moment in time.
 
-The [Complete]([/wiki/Complete]) edition contains all valid facts from [:BaseKB]](http://basekb.com/) which is a purified extract of [Freebase](http://www.freebase.com/).  The [Compact] edition is a smaller version tuned for low cost and high performance.
+The [Complete]([/wiki/Complete]) edition contains all valid facts from [:BaseKB](http://basekb.com/) which is a purified extract of [Freebase](http://www.freebase.com/).  The [Compact] edition is a smaller version tuned for low cost and high performance.
 
 # How to get it
 
