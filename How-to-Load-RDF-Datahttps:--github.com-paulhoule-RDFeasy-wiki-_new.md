@@ -8,7 +8,7 @@ We're assuming your RDF data is stored on an EBS volume (called `DATA`) in some 
 
 RDFeasy targets the `r3` series of instances in AWS.  Up to at least the `r3.2xlarge` instance,  the size of the database file that can be stored on an EBS is the factor that limits how much you can load and this is expected to continue up to the `r3.4xlarge` without software changes.
 
-# Creating the Machine.
+# Creat the Machine
 
 1. Start up instance from Base AMI ami-38739950 in the same `ZONE` as `DATA`;  log in but do not proceed until database password (visible on login) is assigned.
 # Update operating system
