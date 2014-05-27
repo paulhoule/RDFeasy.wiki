@@ -19,10 +19,10 @@ You DO NOT want to update the operating system during the first boot,  before th
 
 The following procedure is overkill but bulletproof.
 
-1. sudo service virtuoso stop
-2. sudo apt-get update
-3. sudo apt-get upgrade -y
-4. sudo reboot
+1. `sudo service virtuoso stop`
+2. `sudo apt-get update`
+3. `sudo apt-get upgrade -y`
+4. `sudo reboot`
 
 # Prepare Machine For Loading
 
