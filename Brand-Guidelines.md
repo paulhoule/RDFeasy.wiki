@@ -1,0 +1,1 @@
+It is "RDFeasy",  not "RDFEasy".  I'm not racing to fix every case where the capitalization is wrong,  but for future reference this is the correct rendering.
