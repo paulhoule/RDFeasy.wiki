@@ -32,7 +32,7 @@ In these steps,  the `var` directory for Virtuoso is copied to an SSD and remoun
 2. `wait_until virtuoso_ready` (junk output from the curl command is normal when this script runs)
 3. `disable_fulltext` 
 4. use AWS Console or API to assign `DATA` to /dev/xvdp
-5. sudo mkdir /mnt/data ; sudo mount /dev/xvdp1 /mnt/data
+5. `sudo mkdir /mnt/data ; sudo mount /dev/xvdp1 /mnt/data`
 
 # Schedule load
 
