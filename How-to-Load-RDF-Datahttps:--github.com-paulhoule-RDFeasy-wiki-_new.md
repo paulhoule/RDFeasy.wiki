@@ -46,7 +46,7 @@ In the Virtuoso bulk loading process,  it is necessary first to populate the dat
 Shell scripts are included to schedule the loading of certain data sets.  If you use the `snap-7dbc8eaf` data set that includes :BaseKB Gold and :SubjectiveEye,  there are two different loader scripts:
 
 `schedule_small_load` -- loads the [Compact Edition](https://github.com/paulhoule/RDFeasy/wiki/Compact-Edition) of :BaseKB on an `r3.xlarge` instance.
-`schedule_large_load` -- loads the [Complete Edition(https://github.com/paulhoule/RDFeasy/wiki/Complete-Edition) of :BaseKB on an `r3.2xlarge` instance
+`schedule_large_load` -- loads the [Complete Edition](https://github.com/paulhoule/RDFeasy/wiki/Complete-Edition) of :BaseKB on an `r3.2xlarge` instance
 
 Looking at the [source code](https://github.com/paulhoule/RDFeasy/blob/master/bin/schedule_small_load) for these scripts may give you some idea as to how to write your own scripts to load your own data sets.  The `RDFeasy` directory is checked in with Git;  feel free to fork it if you wish to write your own loading scripts.
 
