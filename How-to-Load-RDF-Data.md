@@ -87,4 +87,4 @@ The time scale of image creation is `an hour or so` for data sets that fill an `
 
 # Using the machine image
 
-Launch the machine image on the same-sized instance as you used to create it.  See (usage instructions)[https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage] for  for the new AMI.
+Launch the machine image on the same-sized instance as you used to create it.  See [usage instructions](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage} for  for the new AMI.
