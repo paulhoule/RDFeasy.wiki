@@ -4,6 +4,10 @@ We're assuming your RDF data is stored on an EBS volume (called `DATA`) in some 
 
 (An alternative strategy is to create a new `DATA` volume,  attach, format and mount,  then copy the data from some other location such as S3 before you schedule the load.)
 
+## System sizing
+
+RDFeasy targets the `r3` series of instances in AWS.  Up to at least the `r3.2xlarge` instance,  the size of the database file that can be stored on an EBS is the factor that limits how much you can load and this is expected to continue up to the `r3.8xlarge`.  
+
 # Creating the Machine.
 
 1. Start up instance from Base AMI ami-38739950 in the same `ZONE` as `DATA`;  log in but do not proceed until database password (visible on login) is assigned -- currently this product targets the `r3` machine series in AWS.
