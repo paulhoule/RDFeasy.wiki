@@ -9,11 +9,11 @@ The complete edition of :BaseKB contains all statements that we consider valid a
 The complete edition contains the following divisions of Freebase
 
 ```
-a          facts of the nature ":a rdf:type :b"
-key        freebase keys expressed as /-separated paths (ex "/wikipedia/en/Wall_of_Voodoo")
-label      names for things specified as rdfs:label
-links      links between concepts in Freebase
-literals   literal facts about Freebase concepts
+a                     facts of the nature ":a rdf:type :b"
+key                   freebase keys expressed as /-separated paths (ex "/wikipedia/en/Wall_of_Voodoo")
+label                 names for things specified as rdfs:label
+links                 links between concepts in Freebase
+literals              literal facts about Freebase concepts
 description           full text descriptions of topics
 dotdot                materialized property paths that pass through CVTs (now empty)
 keyNs                 the Freebase key structure expressed as a directed acyclic graph
@@ -34,7 +34,6 @@ This product also contains [:Subjective Eye 3D for :BaseKB.](https://github.com/
 # Copyright 
 
 Note that :BaseKB is under a Creative Commons Attribution License,  whereas :SubjectiveEye is under a Share-Alike License.  If you wish to exclude share-alike content,  restrict your queries to the following graph:
-
 
 ```
 <http://rdf.basekb.com/graph/BaseKB>
