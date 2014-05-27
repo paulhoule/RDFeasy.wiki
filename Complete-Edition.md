@@ -2,7 +2,7 @@
 
 The infovore framework divides Freebase into several [Horizontal Subdivisons](https://github.com/paulhoule/infovore/wiki/Horizontal-Divisions-of-Freebase).  Some of these divisions contain the same data expressed in different ways:  for instance the `key` and the `keyNs` divisions express the same information in two different ways,  as do the `label` and `name` divisions.  
 
-The complete edition of :BaseKB contains all statements that we consider valid and useful.
+The complete edition of :BaseKB contains all statements from Freebase that we consider valid and useful.
 
 # Included data
 
