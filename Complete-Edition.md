@@ -10,7 +10,8 @@ The complete edition contains the following divisions of Freebase
 
 ```
 a                     facts of the nature ":a rdf:type :b"
-key                   freebase keys expressed as /-separated paths (ex "/wikipedia/en/Wall_of_Voodoo")
+key                   freebase keys expressed as /-separated paths 
+                         (ex. "/wikipedia/en/Wall_of_Voodoo")
 label                 names for things specified as rdfs:label
 links                 links between concepts in Freebase
 literals              literal facts about Freebase concepts
