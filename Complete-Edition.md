@@ -39,4 +39,6 @@ Note that :BaseKB is under a Creative Commons Attribution License,  whereas :Sub
 <http://rdf.basekb.com/graph/BaseKB>
 ```
 
+# Statistics
 
+:BaseKB Gold Complete Edition contains `1170911131` triples and consumes 106GB of storage on the SSD.
