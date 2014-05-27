@@ -1,6 +1,8 @@
 # Introduction
 
-The infovore framework divides Freebase into several [Horizontal Subdivisons](https://github.com/paulhoule/infovore/wiki/Horizontal-Divisions-of-Freebase).  Some of these divisions contain the same data expressed in different ways:  for instance the `key` and the `keyNs` divisions express the same information in two different ways,  as do the `label` and `name` divisions.  The compact edition achieves high performance and low operating cost through selection of a minimal subset of Freebase data.
+The infovore framework divides Freebase into several [Horizontal Subdivisons](https://github.com/paulhoule/infovore/wiki/Horizontal-Divisions-of-Freebase).  Some of these divisions contain the same data expressed in different ways:  for instance the `key` and the `keyNs` divisions express the same information in two different ways,  as do the `label` and `name` divisions.  
+
+The compact edition achieves high performance and low operating cost through selection of a minimal subset of Freebase data.  (The [complete edition](https://github.com/paulhoule/RDFeasy/wiki/Complete-Edition) is there if you have to have it all.)
 
 # Included data
 
@@ -48,6 +50,4 @@ notableForPredicate   a second graph connected with notable types
 
 Future releases of the compact edition may include `webpages` links.  The notable type
 information helps deal with cases such as [Arnold Schwarzenegger](http://www.freebase.com/m/0tc7) where a topic (often a purpose) has a large number of types and it is necessary to express the most important one.  The format of notability information is awkward,  and future versions of the compact edition may contain notability information packaged for improved ease-of-use.
-
-A "Max" edition is planned for people who just have to have everything.
 
