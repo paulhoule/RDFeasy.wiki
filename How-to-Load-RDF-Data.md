@@ -79,7 +79,7 @@ By creating the machine image,  you take a snapshot of the database state which 
 4. `add_ebs_database_to_fstab`
 5. `shred_evidence_and_halt`
 
-The last script removes cryptographic key information to make the AMI safe for general distribution.  Your cryptographic keys will be installed when you create a new instance based on this AMI,  however,  the loss of key information  on the `HOST` means you will not be able to log into it if you reboot it.  This condition can be repaired by mounting the root filesystem of `HOST` on another computer and editing the `\home\ubuntu\authorized_keys` but it is a best practice to terminate `HOST` once you've created an image from host.
+The `shred_evidence_and_halt` removes cryptographic key information to make the AMI safe for general distribution.  Your cryptographic keys will be installed when you create a new instance based on this AMI,  however,  the loss of key information  on the `HOST` means you will not be able to log into it if you reboot it.  This condition can be repaired by mounting the root filesystem of `HOST` on another computer and editing the `\home\ubuntu\authorized_keys` but it is a best practice to terminate `HOST` once you've created an image from host.
 
 Finally,  you need to create the machine image.  This can be done from the EC2 Management Console.  You should make sure that exactly one EBS volume (the `NEW` volume) is attached to the machine and that this volume is marked with "Delete on Termination" as true.  (This way you can spin up and terminate many instances of this machine without the accumulation of large EBS volumes)
 
