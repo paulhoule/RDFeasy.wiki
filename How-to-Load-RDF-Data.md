@@ -83,7 +83,7 @@ The last script removes cryptographic key information to make the AMI safe for g
 
 Finally,  you need to create the machine image.  This can be done from the EC2 Management Console.  You should make sure that exactly one EBS volume (the `NEW` volume) is attached to the machine and that this volume is marked with "Delete on Termination" as true.  (This way you can spin up and terminate many instances of this machine without the accumulation of large EBS volumes)
 
-The time scale of image creation is `an hour or so` for data sets that fill an `r3.xlarge` or `r3.xlarge2`.  Terminate `HOST` when the image is complete.
+The time scale of image creation is 'an hour or so' for data sets that fill an `r3.xlarge` or `r3.xlarge2`.  Terminate `HOST` when the image is complete.
 
 # Using the machine image
 
