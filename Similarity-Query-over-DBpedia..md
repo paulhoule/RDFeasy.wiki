@@ -47,4 +47,4 @@ Note you mainly get Marvel characters,  despite the fact that Deadpool has analo
 
 Ths query is a good one to benchmark too.  With an `r3.large` and from a cold start that query took 253s to run against EBS and 27s sec against the SSD after initialization.  (Not quite as cold as a start) and the same query takes about 17s to run if we run it over and over again.
 
-Generally you get good results if you replace `:Deadpool` with anything else.
+Generally you get satisfying results if you replace `:Deadpool` with anything else.  Timing is similar if you run these queries against the DBpedia public endpoint,  but note that the public endpoint doesn't contain the page links,  which make a big difference in this calculation.
