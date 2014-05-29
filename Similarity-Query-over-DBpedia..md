@@ -43,8 +43,8 @@ http://dbpedia.org/resource/Cyclops_(comics)                                    
 http://dbpedia.org/resource/Nightcrawler_(comics)                                 46
 ```
 
-Note you mainly get Marvel characters,  despite the fact that Deadpool has analogues in the D.C. universe such as Deathstroke and Ambush Bug.  I think this is because of high linkage between concepts in the Marvel Universe,  that is,  they have fought the same enemies,  only Marvel characters could be involved with Adamantium and such.
+Note you mainly get Marvel characters,  despite the fact that Deadpool has analogues in the D.C. universe such as Deathstroke and Ambush Bug.  I think this is because of high linkage between concepts in the Marvel Universe,  that is,  they have fought the same enemies,  only a Marvel character could have an Adamantium nose.
 
-Ths query is a good one to benchmark too.  With an `r3.large` and from a cold start that query took 253s to run against EBS and 27s sec against the SSD after initialization.  (Not quite as cold as a start) and the same query takes about 17s to run if we run it over and over again.
+This query is a good one to benchmar..  With an `r3.large` and from a cold start that query took 253s to run against EBS and 27s sec against the SSD after initialization.  (Not quite as cold as a start) and the same query takes about 17s to run if we run it over and over again.
 
 Generally you get satisfying results if you replace `:Deadpool` with anything else.  Timing is similar if you run these queries against the DBpedia public endpoint,  but note that the public endpoint doesn't contain the page links,  which make a big difference in this calculation.
