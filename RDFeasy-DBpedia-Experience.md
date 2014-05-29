@@ -47,8 +47,9 @@ Once the system is initialized (this may take several minutes after boot) you ca
  507696563 short_abstracts_en.nt.gz
   42206298 skos_categories_en.nt.gz
  272180789 wikipedia_links_en.nt.gz
-
 ```
+
+The content of the DBpedia files is described [here](http://wiki.dbpedia.org/Downloads39).  A notable addition is the `wikipedia_links_en` which is not contained in the [DBpedia public SPARQL endpoint](http://dbpedia.org/sparql).
 
 # Legal
 
