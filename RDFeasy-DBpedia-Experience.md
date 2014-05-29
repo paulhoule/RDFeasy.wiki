@@ -17,6 +17,39 @@ This product is in testing for the AWS Marketplace.  Inclusive of hardware and s
 
 Once the system is initialized (this may take several minutes after boot) you can run SPARQL queries against the data with the included OpenLink Virtuoso 7 Open Source Edition database.  [See here](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage) for more details,  and [here](https://github.com/paulhoule/RDFeasy/wiki/Similarity-Query-over-DBpedia.) for a test query.
 
+# Detailed contents
+
+```
+   bytes            name
+ 225063511 article_categories_en.nt.gz
+  16353802 category_labels_en.nt.gz
+  13687033 disambiguations_en.nt.gz
+ 167411439 external_links_en.nt.gz
+  21332697 geo_coordinates_en.nt.gz
+  11730083 homepages_en.nt.gz
+  98424537 images_en.nt.gz
+ 102193930 instance_types_en.nt.gz
+ 266037481 interlanguage_links_en.nt.gz
+  16221417 iri_same_as_uri_en.nt.gz
+ 184563283 labels_en.nt.gz
+ 912679072 long_abstracts_en.nt.gz
+ 304873473 mappingbased_properties_cleaned_en.nt.gz
+ 190016646 page_ids_en.nt.gz
+1616582338 page_links_en.nt.gz
+  96215105 part-r-00000.gz            <-- :SubjectiveEye For DBpedia
+  68129799 persondata_en.nt.gz
+       995 pnd_en.nt.gz
+ 739470897 raw_infobox_properties_en.nt.gz
+    937584 raw_infobox_property_definitions_en.nt.gz
+ 108786968 redirects_transitive_en.nt.gz
+ 219335180 revision_ids_en.nt.gz
+ 275843550 revision_uris_en.nt.gz
+ 507696563 short_abstracts_en.nt.gz
+  42206298 skos_categories_en.nt.gz
+ 272180789 wikipedia_links_en.nt.gz
+
+```
+
 # Legal
 
 Users of this AMI are bound to the [End User License Agreement](wiki/EULA)
