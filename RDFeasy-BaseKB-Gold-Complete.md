@@ -18,7 +18,7 @@ The [Complete]([/wiki/Complete]) edition contains all valid facts from [:BaseKB]
 
 # How to get it
 
-This product is being tested for the [AWS Marketplace](https://aws.amazon.com/marketplace/) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.90 cents an hour for the minimum configuration.
+This product is available in the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KRKRYW0) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.90 cents an hour for the minimum configuration.
 
 # Getting Started
 
