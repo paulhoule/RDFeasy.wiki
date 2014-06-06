@@ -10,7 +10,7 @@ This distribution contains an empty database and is designed for people who'd li
 
 # How to get it
 
-This product is on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KDO5IFA) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
+This product is on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KRI3DWW) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
 
 # Getting Started
 
