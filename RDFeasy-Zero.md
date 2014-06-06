@@ -7,13 +7,15 @@ RDFEasy BaseKB Zero consists of
 3. A collection of shell scripts for automation
 
 This distribution contains an empty database and is designed for people who'd like to load data into a triple store and optionally package it as an AMI.
+
 # How to get it
 
-This product is on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KDO5IFA) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.225 cents an hour for the minimum configuration.
+This product is on the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KDO5IFA) and,  if you have an AWS account,  it can be provisioned with a single click.  Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
 
 # Getting Started
 
-Once the system is initialized (this may a few minutes after boot) you can run SPARQL queries against the data with the included OpenLink Virtuoso 7 Open Source Edition database.  [See here](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage) for more details.
+At boot,  this database contains only the 5000 or so facts that are asserted in a Virtuoso database out of
+the factory.  Follow the [instructions to load RDF data.](https://github.com/paulhoule/RDFeasy/wiki/How-to-Load-RDF-Data)
 
 # Legal
 
