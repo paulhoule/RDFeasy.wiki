@@ -10,7 +10,7 @@ RDFeasy targets the `r3` series of instances in AWS.  Up to at least the `r3.2xl
 
 # Create the Machine
 
-1. Start up instance from Base AMI ami-38739950 in the same `ZONE` as `DATA`;  log in but do not proceed until database password (visible on login) is assigned.
+1. Start up instance of product [B00KRI3DWW](https://aws.amazon.com/marketplace/pp/B00KRI3DWW/) in the same `ZONE` as `DATA`;  log in but do not proceed until database password (visible on login) is assigned.
 
 Instructions for logging in are in the [Basic Usage instructions](https://github.com/paulhoule/RDFeasy/wiki/Basic-Usage)
 
