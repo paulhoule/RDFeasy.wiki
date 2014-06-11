@@ -11,7 +11,7 @@ RDFEasy DBpedia Experience consists of
 
 # How to get it
 
-This product is in testing for the AWS Marketplace.  Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
+This product is available in the [AWS Marketplace](https://aws.amazon.com/marketplace/pp/B00KQPGYYA) with one-click activation. Inclusive of hardware and software, this product costs 0.45 cents an hour for the minimum configuration.
 
 # Getting Started
 
