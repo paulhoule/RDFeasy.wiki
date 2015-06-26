@@ -1,8 +1,8 @@
 # What's in the Box?
 
-RDFEasy BaseKB Gold Compact consists of
+RDFEasy BaseKB Gold Ulimate consists of
 
-1. Ubuntu Linux 13.10
+1. Ubuntu Linux 15.04
 2. OpenLink Virtuoso Open Source Edition
 3. A collection of shell scripts for automation
 4. A database (:BaseKB) containing information from Freebase
@@ -12,9 +12,7 @@ RDFEasy BaseKB Gold Compact consists of
 
 [:BaseKB](http://basekb.com/) is a cleaned and purified extract of Freebase.
 
-[:BaseKB Gold](http://basekb.com/gold/) is :BaseKB captured at a specific moment in time.
-
-The [Compact]([/wiki/Compact]) edition is a subset of facts from Freebase that maximizes performance
+[:BaseKB Gold](http://basekb.com/gold/) is :BaseKB captured at a specific moment in time;  :BaseKB Gold Ultimate is based on the last Freebase dump of April 19, 2015.
 
 # How to get it
 
@@ -28,9 +26,9 @@ Once the system is initialized (this may take 10-20 minutes after boot) you can 
 
 Users of this AMI are bound to the [End User License Agreement](wiki/EULA)
 
-This AMI is based an the Ubuntu 13.10 AMI supplied by Amazon Web Services;  components of Ubuntu are under the GNU Public License and other open source software licenses.  Virtuoso Open Source Edition is 
-Copyright (C) 1998-2014 OpenLink Software licensed under the GNU Public License.  RDFEasy is Copyright (C) 2014 Ontology2 licensed under the MIT License.
+This AMI is based an the Ubuntu 15.04 AMI supplied by Amazon Web Services;  components of Ubuntu are under the GNU Public License and other open source software licenses.  Virtuoso Open Source Edition is 
+Copyright (C) 1998-2015 OpenLink Software licensed under the GNU Public License.  RDFEasy is Copyright (C) 2014 Ontology2 licensed under the MIT License.
 
-:BaseKB data is Copyright (C) 2014 Ontology2 and is available under a CC-BY/US License. :BaseKB contains data from [http://freebase.com/](Freebase.)
+:BaseKB data is Copyright (C) 2015 Ontology2 and is available under a CC-BY/US License. :BaseKB contains data from [http://freebase.com/](Freebase.)
 
 :SubjectiveEye data is Copyright (C) 2014 Ontology2 and is available under CC-BY-SA/US.  :SubjectiveEye contains data from [Wikimedia Foundation usage logs](http://dumps.wikimedia.org/other/pagecounts-raw/).
