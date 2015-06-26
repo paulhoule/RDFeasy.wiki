@@ -2,8 +2,8 @@
 
 RDFEasy BaseKB Gold Ulimate consists of
 
-1. Ubuntu Linux 15.04
-2. OpenLink Virtuoso Open Source Edition
+1. Ubuntu Linux 14.04LTS
+2. OpenLink Virtuoso Open Source Edition 7.2.1
 3. A collection of shell scripts for automation
 4. A database (:BaseKB) containing information from Freebase
 5. facts from :SubjectiveEye that assign subjective importance to topics in :BaseKB
